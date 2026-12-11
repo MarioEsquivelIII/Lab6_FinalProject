@@ -1,0 +1,111 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f4ef;
+    color: #26332e;
+}
+
+header{
+    background: #244c40;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1, header p{
+    margin: 8px;
+}
+
+main{
+    max-width: 1400px;
+    margin: auto;
+    padding: 20px;
+}
+
+.description, footer{
+    text-align: center;
+    color: #64726c;
+}
+
+.controls {
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.controls, .stat, .chart, .details{
+    background: white;
+    padding: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+.stat, .chart{
+    flex: 1;
+    min-width: 0;
+}
+
+.stat p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #244c40;
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+select, button {
+    padding: 8px;
+    border-radius: 5px;
+}
+
+button{
+    background: #244c40;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="range"]{
+    accent-color: #38745f;
+}
+
+svg{
+    width: 100%;
+    height: auto;
+}
+
+circle, .bar{
+    cursor: pointer;
+}
+
+#legend {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+#selectedItem{
+    white-space: pre-line;
+    line-height: 1.6;
+}
+
+#tooltip{
+    position: fixed;
+    background: #244c40;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    pointer-events: none;
+    white-space: pre-line;
+    opacity: 0;
+    z-index: 100;
+}
+
+footer{
+    margin-top: 20px;
+    font-size: 12px;
+}

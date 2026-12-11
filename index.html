@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chessecake Factory Nutrition Explorer</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>The Chessecake Factory</h1>
+        <p>Interactive Nutrition Explorer</p>
+    </header>
+
+    <main>
+        <p class="des">
+            Explore menu items and find options that match
+            your calorie and protein goals.
+        </p>
+
+        <div class="controls">
+            <div>
+                <label for="category"> Food Category</label>
+                <select id="category">
+                    <option value="All">All Categories</option>
+                    <option value="Food">Food</option>
+                    <option value="Drinks">Drinks</option>
+                    <option value="Add Ons">Add Ons</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="calories">
+                    Maximum Calories:
+                    <span id="calorieValue ">3000</span>
+                </label>
+
+                <input type="range" id="calories" min="0" max="3000" step="50" value="3000">
+            </div>
+
+            <div>
+                <label for="protein">
+                    Minimum Protein:
+                    <span id="proteinValue ">0</span>g
+                </label>
+
+                <input type="range" id="protein" min="0" max="120" step="5" value="0">
+            </div>
+
+            <div>
+
+                <label for="ranking">Rank Items By</label>
+
+                <select id="ranking">
+                    <option value="protein">Protein</option>
+                    <option value="calories">Calories</option>
+                    <option value="efficiency">Protein per 100 Calories</option>
+                </select>
+
+            </div>
+
+            <button id="reset">Reset Filters</button>
+        </div>
+
+        <div class="statistics">
+
+            <div class="stat">
+                <h3>Matching Entries</h3>
+                <p id="itemCount">0</p>
+            </div>
+
+            <div class="stat">
+                <h3>Average Calories</h3>
+                <p id="averageCalories">0</p>
+            </div>
+
+            <div class="stat">
+                <h3>Average Protein</h3>
+                <p id="averageProtein">0g</p>
+            </div>
+        </div>
+
+         <div class="charts">
+
+            <div class="chart">
+                <h2>Calories vs. Protein</h2>
+                <svg id="scatterplot"></svg>
+                <div id="legend"></div>
+            </div>
+
+            <div class="chart">
+                <h2 id="barTitle">Top 10 by Protein</h2>
+                <svg id="barchart"></svg>
+            </div>
+
+        </div>
+
+        <div class="details">
+            <h2>Selected Menu Item</h2>
+            <p id="selectedItem">
+                Click a point or bar to explore its nutritional information.
+            </p>
+        </div>
+
+        <footer>
+            Data provided by Georgia Tech CS 4460. 
+            Nutrition information collected November 2026.
+        </footer>
+
+    </main>
+
+        <div id="tooltip"></div>
+        <script src="script.js"></script>
+</body>
+</html>
