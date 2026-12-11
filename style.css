@@ -27,6 +27,12 @@ main{
     color: #64726c;
 }
 
+.controls, .statistics, .charts {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
 .controls {
     align-items: center;
     justify-content: space-between;

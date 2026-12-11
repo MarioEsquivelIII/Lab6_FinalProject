@@ -4,16 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chessecake Factory Nutrition Explorer</title>
+    <link rel="stylesheet" href="style.css">
     <script src="https://d3js.org/d3.v7.min.js"></script>
 </head>
 <body>
     <header>
-        <h1>The Chessecake Factory</h1>
+        <h1>The Cheesecake Factory</h1>
         <p>Interactive Nutrition Explorer</p>
     </header>
 
     <main>
-        <p class="des">
+        <p class="description">
             Explore menu items and find options that match
             your calorie and protein goals.
         </p>
@@ -32,7 +33,7 @@
             <div>
                 <label for="calories">
                     Maximum Calories:
-                    <span id="calorieValue ">3000</span>
+                    <span id="calorieValue">3000</span>
                 </label>
 
                 <input type="range" id="calories" min="0" max="3000" step="50" value="3000">
@@ -41,7 +42,7 @@
             <div>
                 <label for="protein">
                     Minimum Protein:
-                    <span id="proteinValue ">0</span>g
+                    <span id="proteinValue">0</span>g
                 </label>
 
                 <input type="range" id="protein" min="0" max="120" step="5" value="0">
