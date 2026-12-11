@@ -60,7 +60,6 @@ Note: If 'python3' isn't recognized on Windows, instead you can use `python -m h
 | `style.css` | The page styling including the header, controls, statistics boxes, charts and footer. |
 | `script.js` | The D3.js code. It loads and cleans the CSV data, applies the filters, calculates the statistics, draws the scatterplot and bar chart, and manages the clicking and highlighting. |
 | `MyCheesecakeFactoryData.csv` | The dataset. It has one row per menu item and columns for nutrition facts including: calories, protein, fat, carbohydrates and sodium. |
-| `CheesecakeFactoryDatasetReadMe.txt` | Background on the dataset provided via Canvas, including how to cite it. |
 
 ## Main Visualization Features
 1. 'Calories vs. Protein' Scatterplot: Each menu item is shown as a point, colored by category (Food, Drinks or Add Ons). There is also a legend.
